@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="386.0" prefWidth="476.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.marufotomasyon.miniplcide.MarufPlcController">
+
+    <top>
+        <VBox>
+            <MenuBar prefHeight="0.0" prefWidth="476.0">
+                <menus>
+                    <Menu mnemonicParsing="false" text="File">
+                        <items>
+                            <MenuItem mnemonicParsing="false" onAction="#onNewProjectClicked" text="Yeni Proje" />
+                            <MenuItem mnemonicParsing="false" onAction="#onCloseClicked" text="Kapat" />
+                        </items>
+                    </Menu>
+                    <Menu mnemonicParsing="false" text="Edit">
+                        <items>
+                            <MenuItem mnemonicParsing="false" text="Delete" />
+                        </items>
+                    </Menu>
+                    <Menu mnemonicParsing="false" text="Help">
+                        <items>
+                            <MenuItem mnemonicParsing="false" text="About" />
+                        </items>
+                    </Menu>
+                </menus>
+            </MenuBar>
+         <ToolBar prefHeight="40.0" prefWidth="200.0">
+           <items>
+             <Button mnemonicParsing="false" prefHeight="23.0" prefWidth="37.0" text="Sim" />
+           </items>
+         </ToolBar>
+        </VBox>
+    </top>
+
+    <center>
+         <SplitPane dividerPositions="0.18381112984822937, 0.7993254637436762" prefHeight="160.0" prefWidth="200.0">
+           <items>
+             <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="133.0" prefWidth="155.0">
+               <children>
+
+               </children></AnchorPane>
+            <TabPane prefHeight="200.0" prefWidth="200.0" tabClosingPolicy="UNAVAILABLE">
+              <tabs>
+                <Tab text="Untitled Tab 1">
+                  <content>
+                    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+                      <Label fx:id="lblProjectName" alignment="CENTER" text="Aktif proje yok.">
+                           <font>
+                              <Font size="24.0" />
+                           </font></Label>
+                  </content>
+                </Tab>
+                  <Tab text="Untitled Tab 2">
+                      <content>
+                          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+                      </content>
+                  </Tab>
+                  <Tab text="Untitled Tab 3">
+                      <content>
+                          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+                      </content>
+                  </Tab>
+              </tabs>
+            </TabPane>
+            <Accordion>
+              <panes>
+                  <TitledPane animated="false" text="Properties">
+                      <content>
+                          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+                      </content>
+                      <font>
+                          <Font size="10.0" />
+                      </font>
+                  </TitledPane>
+                <TitledPane animated="false" text="Options">
+                  <content>
+                    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+                  </content>
+                     <font>
+                        <Font size="10.0" />
+                     </font>
+                </TitledPane>
+                <TitledPane animated="false" prefWidth="95.0" text="Find and replace">
+                  <content>
+                    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+                  </content>
+                     <font>
+                        <Font size="10.0" />
+                     </font>
+                </TitledPane>
+                <TitledPane animated="false" text="Watch table">
+                  <content>
+                    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+                  </content>
+                     <font>
+                        <Font size="10.0" />
+                     </font>
+                </TitledPane>
+              </panes>
+            </Accordion>
+           </items>
+         </SplitPane>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER_LEFT" prefHeight="0.0" prefWidth="476.0" spacing="10.0" style="-fx-background-color: #f4f4f4; -fx-padding: 5 10 5 10; -fx-border-color: #cccccc; -fx-border-width: 1 0 0 0;">
+            <children>
+                <Label fx:id="lblLeftStatus" text="Left status" textFill="#888888" />
+
+                <Region prefHeight="2.0" prefWidth="317.0" HBox.hgrow="ALWAYS" />
+
+                <Label fx:id="lblRightStatus" text="Right status" textFill="#888888" />
+            </children>
+        </HBox>
+    </bottom>
+
+</BorderPane>
